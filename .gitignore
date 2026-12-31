@@ -1,0 +1,38 @@
+# Keil MDK-ARM build outputs and IDE state
+**/MDK-ARM/line_tracking_car/
+**/MDK-ARM/*.uvoptx
+**/MDK-ARM/*.uvguix.*
+**/MDK-ARM/*.scvd
+**/MDK-ARM/DebugConfig/
+**/MDK-ARM/EventRecorderStub.scvd
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.htm
+*.lnp
+*.sct
+*.dep
+*.crf
+*.o
+*.d
+*.obj
+*.lst
+*.iex
+*.build_log.htm
+
+# Host test & simulation temporary outputs
+**/TEST/work/
+*.exe
+*.pdb
+*.ilk
+__pycache__/
+*.pyc
+
+# Logs, backups, OS artifacts
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
